@@ -558,6 +558,7 @@ function showScene(id) {
            {
               bg.volume = 0.2;
                bg.play();
+               bg.play().catch(()=>{});
             }
             function showMsg(btn,num){
                 let messages = [
@@ -810,11 +811,6 @@ function restart() {
 
 }
 
-</script>
-<script>
-    window.onload = () => {
-    showScene("countdown-screen");
-};
 </script>
 
      </body>
