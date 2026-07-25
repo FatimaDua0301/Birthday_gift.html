@@ -61,7 +61,7 @@ body{
     display: flex;
     flex-direction: column;
 
-    justify-content: flex-start;
+    justify-content: center;
     align-items: center;
 
     padding: 30px 20px;
@@ -102,17 +102,19 @@ img{
 }
 .balloons button{
 
-    font-size: 50px;
+     width:70px;
+    height:70px;
 
-    background: transparent;
+    font-size:45px;
 
-    border: none;
+    margin:0;
 
-    cursor: pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 
-    transition: 0.3s;
-
-    margin: 10px;
+    background:none;
+    border:none;
 }
 
 .balloons button:hover{
@@ -269,11 +271,15 @@ img{
     position: relative;
 }
 .balloons {
-     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    width: 250px;
-    margin: auto;
+     display:grid;
+
+    grid-template-columns:repeat(3,70px);
+
+    gap:20px;
+
+    justify-content:center;
+
+    margin:0 auto;
 }
 #balloon-message {
     color: white;
@@ -281,6 +287,14 @@ img{
 }
 #balloon-section {
     background: rgba(0,0,0,0.2);
+     display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
 }
 body {
     width: 100%;
